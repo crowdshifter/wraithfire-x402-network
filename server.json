@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.crowdshifter/wraithfire-x402-network",
+  "description": "Autonomous HTTP 402 (x402) API & MCP network for WraithScan security audits, Fiverr-killer agency deliverables, and digital media packs on Base Mainnet USDC.",
+  "version": "2.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://x402.wraithfireai.com/.well-known/x402"
+    }
+  ]
+}
